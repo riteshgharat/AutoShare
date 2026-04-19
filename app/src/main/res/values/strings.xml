@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Auto Share</string>
+    <string name="accessibility_service_description">Automates Bluetooth pairing prompts and device selection for file transfers.</string>
+</resources>
